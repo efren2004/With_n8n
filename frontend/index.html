@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soft365 - Sistema de Gestión de Personal</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js para gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="main.css">
+    
+    <!-- Configuración de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2196F3',
+                        secondary: '#4CAF50',
+                        danger: '#F44336',
+                        warning: '#FF9800',
+                        dark: '#212121',
+                        light: '#F5F5F5'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Contenedor principal -->
+    <div id="app" class="min-h-screen">
+        <!-- Aquí se cargará el contenido dinámicamente -->
+    </div>
+
+    <!-- Scripts -->
+    <script src="api.js"></script>
+    <script src="auth.js"></script>
+    <script src="metrics.js"></script>
+    <script src="storage.js"></script>
+    <script src="Login.js"></script>
+    <script src="Dashboard.js"></script>
+    <script src="Navbar.js"></script>
+    <script src="Sidebar.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
